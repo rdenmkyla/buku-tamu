@@ -66,6 +66,7 @@ try {
                 <label>Pesan</label>
                 <textarea name="pesan" maxlength="500" rows="3" required></textarea>
                 <button type="submit">Kirim</button>
+                <button type="reset" style="background-color: #6b7280; margin-left: 8px;">Batal</button>
             </form>
         </div>
 
