@@ -1,0 +1,80 @@
+:root {
+    --aksen: #2563eb;
+    --teks: #1f2937;
+    --bg: #f9fafb;
+    --card: #ffffff;
+    --border: #e5e7eb;
+}
+
+* { box-sizing: border-box; }
+
+body {
+    margin: 0;
+    padding: 24px 16px;
+    font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+    background: var(--bg);
+    color: var(--teks);
+}
+
+.wrap { max-width: 640px; margin: 0 auto; }
+
+h1 { margin: 0 0 4px; color: var(--aksen); }
+
+.sub { margin: 0 0 20px; color: #6b7280; }
+
+.card, .pesan {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 16px;
+    margin-bottom: 14px;
+}
+
+label { display: block; font-weight: 600; margin-bottom: 4px; }
+
+input, textarea {
+    width: 100%;
+    padding: 8px 10px;
+    margin-bottom: 12px;
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    font: inherit;
+}
+
+button {
+    background: var(--aksen);
+    color: #fff;
+    border: none;
+    padding: 10px 18px;
+    border-radius: 6px;
+    font: inherit;
+    cursor: pointer;
+}
+
+button:hover { opacity: 0.9; }
+
+.count { color: #6b7280; font-size: 14px; }
+
+.pesan-head {
+    display: flex;
+    justify-content: space-between;
+    font-size: 14px;
+    margin-bottom: 8px;
+}
+
+.pesan-head span { color: #6b7280; }
+
+.pesan p { margin: 0 0 10px; }
+
+.hapus { color: #dc2626; font-size: 14px; text-decoration: none; }
+
+.hapus:hover { text-decoration: underline; }
+
+.alert {
+    background: #fef2f2;
+    border: 1px solid #fecaca;
+    color: #b91c1c;
+    padding: 12px 14px;
+    border-radius: 8px;
+    margin-bottom: 14px;
+}
